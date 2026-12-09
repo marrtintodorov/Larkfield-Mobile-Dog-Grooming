@@ -324,6 +324,12 @@ p { margin: 0 0 1em; }
   border-color: var(--blue);
 }
 
+/* Form status line and spam guard */
+.enquiry-status { margin: 14px 0 0; min-height: 1.6em; font-weight: 600; }
+.enquiry-status.is-ok { color: var(--blue-dark); }
+.enquiry-status.is-error { color: #B3261E; }
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
 /* Footer */
 .site-footer {
   background: var(--lavender);

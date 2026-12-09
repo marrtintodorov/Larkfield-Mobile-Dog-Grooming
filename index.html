@@ -130,7 +130,7 @@
           <h2>Book a groom</h2>
           <p>Tell us a little about your dog and when you'd like us to come. Priya will reply to confirm a time.</p>
         </div>
-        <form class="enquiry-form" action="#" method="post">
+        <form id="enquiry-form" class="enquiry-form" action="#" method="post">
           <div class="field">
             <label for="name">Your name</label>
             <input id="name" name="name" type="text" autocomplete="name" required>
@@ -160,8 +160,14 @@
             <textarea id="message" name="message" rows="4"
               placeholder="Anything Priya should know? Coat condition, nerves, access to your home..."></textarea>
           </div>
+          <!-- Spam guard: hidden from people, robots fill it in -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="enquiry-website">Website</label>
+            <input id="enquiry-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
           <div class="field-wide">
             <button type="submit" class="btn btn-purple">Send enquiry</button>
+            <p id="enquiry-status" class="enquiry-status" role="status"></p>
           </div>
         </form>
       </div>
@@ -195,6 +201,7 @@
     <p class="copyright">&copy; 2026 Larkfield Mobile Dog Grooming</p>
   </footer>
 
+  <script src="form.js" defer></script>
 </body>
 
 </html>
